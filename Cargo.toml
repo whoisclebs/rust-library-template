@@ -1,0 +1,17 @@
+[package]
+name = "my-project"
+version = "0.0.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Describe your library in one sentence."
+license = "MIT"
+repository = "https://github.com/whoisclebs/rust-library-template"
+include = ["/src", "/README.md", "/LICENSE"]
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[lints.clippy]
+all = "warn"
+unwrap_used = "warn"
